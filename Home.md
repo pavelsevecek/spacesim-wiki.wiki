@@ -1,1 +1,1 @@
-Welcome to the spacesim-wiki wiki!
+Welcome to the spacesim wiki!
